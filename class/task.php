@@ -2015,7 +2015,7 @@ class Footnotes_Task {
 						 *
 						 * @since 2.1.0
 						 */
-						$l_str_excerpt_text .= Footnotes_Settings::instance()->get( Footnotes_Settings::C_STR_FOOTNOTES_TOOLTIP_READON_LABEL );
+						$l_str_excerpt_text .= Footnotes_Settings::instance()->get_readon_label();
 
 						$l_str_excerpt_text .= self::$a_bool_hard_links_enabled ? '</a>' : '</span>';
 					}

@@ -1,5 +1,9 @@
 # Changelog
 
+= 2.7.8 =
+
+- feat: add a new filter to allow customization of the tooltip read-on button label.
+
 = 2.7.7 =
 
 - feat: add a new filter to allow customization of the heading text.

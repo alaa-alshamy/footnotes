@@ -1577,6 +1577,29 @@ class Footnotes_Settings {
         return apply_filters( 'mci_footnotes_heading', $default_heading );
     }
 
+    /**
+     * Retrieves the tooltip read-on button label with optional filtering.
+     *
+     * The label is read from the settings when the footnotes are rendered, so the
+     * filter runs after the request language is known and can translate it.
+     *
+     * @since 2.7.8
+     *
+     * @return string The read-on button label, potentially modified by filters.
+     */
+    public function get_readon_label() {
+        $default_label = self::instance()->get( self::C_STR_FOOTNOTES_TOOLTIP_READON_LABEL );
+
+        /**
+         * Filter the tooltip read-on button label.
+         *
+         * @since 2.7.8
+         *
+         * @param string $default_label The read-on button label from settings.
+         */
+        return apply_filters( 'mci_footnotes_readon_label', $default_label );
+    }
+
 	/**
 	 * Deletes each Settings Container and loads the default values for each Settings Container.
 	 *
